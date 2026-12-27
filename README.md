@@ -1,2 +1,2 @@
 # saveme
-Save old people from falling 
+Die App schützt ältere Menschen vor Unfällen und Stürzen. Sie erkennt mögliche Stürze mithilfe von Bewegungssensoren und benachrichtigt automatisch Angehörige oder Kontaktpersonen im Notfall. Zusätzlich bietet sie einen SOS-Notfallknopf und kann den Standort der betroffenen Person übermitteln. Ziel ist es, die Sicherheit älterer Menschen zu erhöhen und im Notfall schnelle Hilfe zu ermöglichen.
