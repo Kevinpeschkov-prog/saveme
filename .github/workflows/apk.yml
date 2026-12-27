@@ -22,6 +22,9 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y zip unzip autoconf automake libtool libtool-bin pkg-config zlib1g-dev cmake libffi-dev libssl-dev libltdl-dev gettext
           pip install buildozer "cython<3.1" setuptools
+          AND=$(python -c "import buildozer.targets.android as a; print(a.__file__)")
+          sed -i 's/latest_v_build_tools = sorted(available_v_build_tools)\[-1\]/latest_v_build_tools = sorted([v for v in available_v_build_tools if not v.is_prerelease] or available_v_build_tools)[-1]/' "$AND"
+          grep -n is_prerelease "$AND" || { echo PATCH-FEHLGESCHLAGEN; exit 1; }
       - run: buildozer android debug
       - uses: actions/upload-artifact@v4
         with:
