@@ -12,7 +12,9 @@ android.permissions = INTERNET,VIBRATE,POST_NOTIFICATIONS,SEND_SMS,ACCESS_FINE_L
 android.api = 34
 android.minapi = 24
 android.archs = arm64-v8a
+android.accept_sdk_license = True
 android.allow_backup = True
+p4a.branch = develop
 
 [buildozer]
 log_level = 2
